@@ -29,8 +29,14 @@ judgements:
 
 tween:
 	rating:
-		scale: 0.35
+		scale: 0.25
+	combo:
+		scale: 0.45
+	numbers:
+		scale: 0.4
 
 placement:
 	anchorX: 0.8
-	rating: [0, 180]
+	rating: [30, 110]
+	combo: [50, 0]
+	numbers: [40, 20]
