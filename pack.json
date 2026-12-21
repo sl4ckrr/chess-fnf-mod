@@ -1,8 +1,8 @@
 {
 	"name": "Chess Mod",
-	"description": "A chess-themed week featuring Mittens and Boyfriend.",
-	"restart":false,
-	"runsGlobally": false,
+	"description": "fnf vs all our favorite chess legends!",
+	"restart": true,
+	"runsGlobally": true,
 	"type": "modpack",
 	"color": [170, 0, 255],
 	"discordRPC": "863222024192262205",
