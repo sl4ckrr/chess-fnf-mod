@@ -1,0 +1,101 @@
+{
+	"directory": "",
+	"defaultZoom": 1,
+	"stageUI": "",
+	"boyfriend": [
+		952,
+		205
+	],
+	"girlfriend": [
+		400,
+		130
+	],
+	"opponent": [
+		94,
+		205
+	],
+	"hide_girlfriend": true,
+	"camera_boyfriend": [
+		-232,
+		183
+	],
+	"camera_opponent": [
+		591,
+		325
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"camera_speed": 1,
+	"objects": [
+		{
+			"type": "sprite",
+			"name": "chessBG",
+			"image": "chess",
+			"x": -36.6,
+			"y": 247,
+			"scale": [
+				0.72,
+				0.72
+			],
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"angle": 0,
+			"filters": 3
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "sprite",
+			"name": "mittensWindow",
+			"image": "window",
+			"x": 224,
+			"y": 408,
+			"scale": [
+				0.19,
+				0.19
+			],
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"angle": 0,
+			"filters": 3
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"type": "sprite",
+			"name": "boyfriendWindow",
+			"image": "window",
+			"x": 1155,
+			"y": 408,
+			"scale": [
+				0.19,
+				0.19
+			],
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"angle": 0,
+			"filters": 3
+		}
+	],
+	"_editorMeta": {
+		"dad": "mittens",
+		"boyfriend": "hikaru",
+		"gf": "gf"
+	}
+}

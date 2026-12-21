@@ -1,0 +1,13 @@
+CHESS MOD VISUAL REFERENCE
+
+Gameplay character placement:
+- Mittens is the opponent and Hikaru is the player.
+- Each character belongs inside its own light square/window in the Chess stage background.
+- Judge placement by the visible sprite bounds in a gameplay screenshot, not only by JSON coordinates or transparent frame bounds.
+- When changing stage layout, keep the Chess background and both window overlays aligned. Avoid changing character JSON offsets for a stage-only placement issue.
+- Inspect the previous stage/config when available before adjusting positions. If there is no history, say so and compare against a user-provided reference image.
+- Check the source mod and built runtime copy; verify the result in game before claiming visual centering is fixed.
+
+Health icons:
+- Hikaru uses images/icons/icon-hikaru.png.
+- Mittens uses images/icons/icon-mittens.png.

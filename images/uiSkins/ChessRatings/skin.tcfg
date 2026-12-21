@@ -1,0 +1,36 @@
+general:
+	antialiasing: true
+
+ratings:
+	sick: sick
+	good: good
+	bad: bad
+	shit: shit
+
+judgements:
+	perfect:
+		image: perfect
+		window: 15
+	great:
+		image: great
+		window: 22.5
+	nice:
+		image: nice
+		window: 35
+	meh:
+		image: meh
+		window: 60
+	bruh:
+		image: bruh
+		window: 75
+	you-suck:
+		image: you-suck
+		window: 105
+
+tween:
+	rating:
+		scale: 0.35
+
+placement:
+	anchorX: 0.8
+	rating: [0, 180]

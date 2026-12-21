@@ -1,0 +1,63 @@
+{
+	"songs": [
+		[
+			"Carefree",
+			"mittens",
+			[
+				226,
+				170,
+				112
+			]
+		],
+		[
+			"Careless",
+			"mittens",
+			[
+				226,
+				170,
+				112
+			]
+		],
+		[
+			"Censory Overload",
+			"mittens",
+			[
+				226,
+				170,
+				112
+			]
+		],
+		[
+			"Cessation",
+			"mittens",
+			[
+				226,
+				170,
+				112
+			]
+		],
+		[
+			"Termination",
+			"mittens",
+			[
+				226,
+				170,
+				112
+			]
+		]
+	],
+	"weekCharacters": [
+		"mittens",
+		"hikaru",
+		""
+	],
+	"weekBackground": "chess",
+	"storyName": "Chess Week",
+	"weekBefore": "",
+	"weekName": "Chess Week",
+	"startUnlocked": true,
+	"hiddenUntilUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false,
+	"difficulties": "Easy, Normal, Hard"
+}
