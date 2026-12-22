@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="hikaru.png">
+	<SubTexture name="Idle0000" x="0" y="0" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0001" x="768" y="0" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0002" x="1536" y="0" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0003" x="2304" y="0" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0004" x="0" y="768" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Idle0005" x="768" y="768" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0000" x="1536" y="768" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0001" x="2304" y="768" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Right0002" x="0" y="1536" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0000" x="768" y="1536" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0001" x="1536" y="1536" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Down0002" x="2304" y="1536" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0000" x="0" y="2304" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0001" x="768" y="2304" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Left0002" x="1536" y="2304" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0000" x="2304" y="2304" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0001" x="0" y="3072" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0002" x="768" y="3072" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0003" x="1536" y="3072" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+	<SubTexture name="Up0004" x="2304" y="3072" width="768" height="768" frameX="0" frameY="0" frameWidth="768" frameHeight="768"/>
+</TextureAtlas>

@@ -1,0 +1,11 @@
+{
+	"image": "mittens",
+	"position": [
+		0,
+		0
+	],
+	"scale": 1,
+	"idle_anim": "Idle",
+	"confirm_anim": "Idle",
+	"antialiasing": true
+}

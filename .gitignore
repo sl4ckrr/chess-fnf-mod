@@ -1,0 +1,8 @@
+**/.wrangler/
+**/public/
+**/node_modules/
+**/.dev.vars
+**/.dev.vars.*
+**/.env
+**/.env.*
+!**/.env.example

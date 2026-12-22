@@ -1,0 +1,11 @@
+{
+	"image": "hikaru",
+	"position": [
+		0,
+		220
+	],
+	"scale": 0.45,
+	"idle_anim": "Idle",
+	"confirm_anim": "Idle",
+	"antialiasing": true
+}
