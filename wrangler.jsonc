@@ -1,5 +1,17 @@
 {
-  "name": "fnf",
+  "name": "fnf-game",
+  "main": "./src/index.js",
   "compatibility_date": "2026-12-04",
-  "pages_build_output_dir": "./launcher"
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./launcher",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "pattern": "fnf.ankomstudios.com",
+      "custom_domain": true
+    }
+  ]
 }
